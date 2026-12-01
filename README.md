@@ -2,7 +2,7 @@
 
 Bienvenidx al repositorio oficial de notas, apuntes y material complementario del **Curso de Física Matemática**. Este espacio está dedicado a recopilar y compartir el contenido desarrollado durante las sesiones del curso.
 
-Las sesiones tendrán lugar en general en el Aula 18 de la Facultad de Física y Matemáticas de la Universidad de La Laguna.
+**Las sesiones tendrán lugar en general en el Aula 18 de la Facultad de Física y Matemáticas de la Universidad de La Laguna.**
 
 ## 📚 Contenido del Curso
 
