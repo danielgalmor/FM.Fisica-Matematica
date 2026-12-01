@@ -18,7 +18,6 @@ A continuación se listan las sesiones impartidas y el estado del material dispo
 *(Se irán añadiendo nuevas sesiones conforme avance el curso).*
 
 
-```
 
 ## 🤝 Contribuciones y Erratas
 
