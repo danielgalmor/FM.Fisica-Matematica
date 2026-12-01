@@ -4,18 +4,29 @@ Bienvenidx al repositorio oficial de notas, apuntes y material complementario de
 
 ## 📚 Contenido del Curso
 
-A continuación se listan las sesiones impartidas y el estado del material disponible:
+A continuación se listan la hoja de ruta del curso y el estado del material correspondiente a cada sesión:
 
 * **Sesión #1: Geometría Diferencial y Álgebra Tensorial**
-
   * **Fecha:** Viernes 16/10/2026
+  * **Notas de la sesión:** [Aquí](FM1_notas.pdf)
+  * **Hoja de Ejercicios de la sesión:** [Aquí](FM1_ejercicios.pdf)
 
 * **Sesión #2: Teoría de Grupos Topológicos**
-
   * **Fecha:** Jueves 03/12/2026
+ 
+* **Sesión #3: Grupos de Lie Matriciales**
+  * **Fecha:** Jueves 17/12/2026 (casi seguro)
+    
+* **Sesión #4: Grupos y Álgebras de Lie**
+  * **Fecha:** TBD (Segundo Cuatrimestre)
 
+* **Sesión #5: Teoría de Representaciones**
+  * **Fecha:** TBD (Segundo Cuatrimestre)
 
-*(Se irán añadiendo nuevas sesiones conforme avance el curso).*
+* **Sesión #6: Aplicaciones de la Teoría de Lie en Física**
+  * **Fecha:** TBD
+ 
+*(El curso es susceptible de ser ampliado si hay tiempo).*
 
 
 
