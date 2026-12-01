@@ -13,7 +13,7 @@ A continuación se listan la hoja de ruta del curso y el estado del material cor
   * **Notas de la sesión:** [Aquí](FM1_notas.pdf)
   * **Hoja de Ejercicios de la sesión:** [Aquí](FM1_ejercicios.pdf)
 
-* **Sesión #2: Teoría de Grupos Topológicos**
+* **Sesión #2: Teoría de Grupos Continuos**
   * **Fecha:** Jueves 03/12/2026, 16.30
   * **Referencias:** [Aquí](Apuntes_de_Teoría_de_Grupos__Galán.pdf)
  
