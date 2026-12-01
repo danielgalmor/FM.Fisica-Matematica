@@ -13,7 +13,7 @@ A continuación se listan la hoja de ruta del curso y el estado del material cor
 
 * **Sesión #2: Teoría de Grupos Topológicos**
   * **Fecha:** Jueves 03/12/2026
-  * **Referencias:** [Aquí](Apuntes_de_Teoría_de_Grupos_Galán.pdf)
+  * **Referencias:** [Aquí](Apuntes_de_Teoría_de_Grupos__Galán.pdf)
  
 * **Sesión #3: Grupos de Lie Matriciales**
   * **Fecha:** Jueves 17/12/2026 (casi seguro)
