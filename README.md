@@ -33,7 +33,7 @@ A continuación se listan la hoja de ruta del curso y el estado del material cor
 
 ## 🤝 Contribuciones y Erratas
 
-Si encuentras algún error tipográfico, errata matemática o tienes alguna sugerencia para mejorar la claridad de los apuntes, no dudes en abrir un *Issue* o enviar un *Pull Request* en este repositorio. ¡Toda ayuda es bienvenida!
+Si encuentras algún error tipográfico, errata matemática o tienes alguna sugerencia para mejorar la claridad de los apuntes, no dudes en escribirme a danielgalmor@gmail.com
 
 ## 📄 Licencia
 
